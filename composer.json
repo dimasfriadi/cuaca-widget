@@ -3,7 +3,7 @@
     "description": "Widget untuk menampilkan cuaca di suatu kota",
     "type": "project",
     "require": {
-        "nesbot/carbon": "^2.30",
+        "nesbot/carbon": "^3.15",
         "tcdent/php-restclient": "^0.1.7"
     }
 }
